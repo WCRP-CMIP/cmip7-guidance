@@ -8,6 +8,45 @@ title: CMIP7 Updates for modelling groups
 This page will be updated with information of interest to modelling groups that the CMIP IPO has communicated by email (most recent at top).
 
 ---
+## 2 December 2026
+
+1. QAQC software update
+2.	Guidance on non-2D grids
+3.	Data Request v1.2.2.6 release now available
+4.	EMD Live! update
+5.	PolMIP update 
+
+### 1. QA QC software update
+
+Following the release of a significant update to the IOOS compliance checker plugin  [“cc-plugin-wcrp” (version 2.4.0)](https://github.com/ESGF/cc-plugin-wcrp/releases/tag/v2.4.0) we would strongly encourage all groups to update their workflows to use this in data preparation and in publication pipelines.
+
+An update to the esgf-qa workflow, which can simplify the running of these compliance checks at scale, has also been [released (version 0.7.0)](https://esgf.github.io/esgf-qa/).
+
+The changes to the cc-plugin-wcrp code have been focussed on improved coordinate validation and greater integration with the ESGVoc vocabulary service.  We do not expect any further substantial changes  to these tools for use with publication of CMIP7 datasets on AFT timescales, but the development team will continue to improve the code through bug fix releases (e.g. to remove false-postitive error reports).
+
+### 2.	Guidance on non-2D grids
+Guidance on which grid_label to use when reporting data on non-2D horizontal grids such as global means, zonal means, ocean basin data, site data, and transect data is now available at the [CMIP7 Guidance pages here](https://wcrp-cmip.github.io/cmip7-guidance/latest/CMIP7/Grid_Labels_for_Derived_Products/).
+
+### 3.	Data Request v1.2.2.6 release now available
+The latest patch release of the Data Request – v1.2.2.6 - is now available. This includes mostly minor fixes, but will also resolve some publishing issues two notable changes are:
+
+1.	landCoverFrac corrected to allow model-specified vegetation types
+2.	definition of “osurf” coordinate corrected to prevent already-produced data failing QC checks..
+
+Full release notes are available: https://wcrp-cmip.org/cmip7-data-request-v1-2-2-6/. 
+
+### 4.	EMD Live! Update
+There will be no EMD Live! drop in sessions during December, and will start again in January with reduced frequency. If you require any assistance with your EMD registration then please contact cmip-ipo@esa.int who can organise a one-to-one session. 
+
+### 5.	PolMIP update 
+The Policy-aligned Model Intercomparison Project (PolMIP) invites modelling centres to participate in its Phase I experiments, SSP2-com-CMIP7 and VL-CF:
+
+- SSP2-com-CMIP7 explores the implementation of national 2030/2035 NDCs and net-zero pledges, complementing ScenarioMIP current-policy pathway ([SSP2-com documentation link here](https://doi.org/10.5281/zenodo.24244604)).
+- VL-CF provides an earlier-action counterfactual aimed at stabilising global warming around 1.5°C ([vl-cf documentation link here](https://zenodo.org/records/21487425)). 
+
+Together with ScenarioMIP reference scenarios and extensions to 2500, these experiments support research on pledge implementation, delayed action, and the effects of overshoot magnitude and duration on regional climate, carbon-cycle feedbacks and long-term recovery. Forcing datasets are available through ESGF input4MIPs, and both emissions- and concentration-driven experiments are supported. Further information about the experiments, including links to the relevant datasets, is available in the [PolMIP experiment overview](https://wcrp-cmip.github.io/cmip7-guidance/latest/CMIP7/Experiment_set_up_and_Forcings/#polmip). Interested centres are welcome to contact Yixiong Lu  and Junting Zhong. The [PolMIP manuscript](https://drive.google.com/drive/folders/1dzAvfFYY2Fh6TXYJ6iZSNuXMy5pHdVZB?usp=drive_link) is now available for preliminary reference.
+
+---
 ## 18 November 2026
 
 1.	QA/QC issues / Data Request update
