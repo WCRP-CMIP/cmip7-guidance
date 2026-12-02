@@ -19,8 +19,9 @@ Each table relates to one of the files within the plugin and has three columns:
   - Value: the value assigned to the property
 
 See [this gist](https://gist.github.com/matthew-mizielinski/c88618e26f40126118ae2be242600643) for the code used to generate the following information.
+The information was generated for [version 2.4.0](https://github.com/ESGF/cc-plugin-wcrp/releases/tag/v2.4.0) of the checker.
 
-## File ([file.toml](https://raw.githubusercontent.com/ESGF/cc-plugin-wcrp/refs/tags/v2.4.0b3/plugins/cmip7/config/wcrp/file.toml))
+## File ([file.toml](https://raw.githubusercontent.com/ESGF/cc-plugin-wcrp/refs/tags/v2.4.0/plugins/cmip7/config/wcrp/file.toml))
 
 | Check | Property | Value |
 | --- | --- | ---|
@@ -31,7 +32,7 @@ See [this gist](https://gist.github.com/matthew-mizielinski/c88618e26f40126118ae
 | file.internal_packing.time | severity | H |
 | file.internal_packing.data | severity | H |
 
-## Global attributes ([global_attributes.toml](https://raw.githubusercontent.com/ESGF/cc-plugin-wcrp/refs/tags/v2.4.0b3/plugins/cmip7/config/wcrp/global_attributes.toml))
+## Global attributes ([global_attributes.toml](https://raw.githubusercontent.com/ESGF/cc-plugin-wcrp/refs/tags/v2.4.0/plugins/cmip7/config/wcrp/global_attributes.toml))
 
 | Check | Property | Value |
 | --- | --- | ---|
@@ -93,7 +94,7 @@ See [this gist](https://gist.github.com/matthew-mizielinski/c88618e26f40126118ae
 | global.consistency.variant_label_vs_physics_index | severity | H |
 | global.consistency.variant_label_vs_forcing_index | severity | H |
 
-## Drs ([drs.toml](https://raw.githubusercontent.com/ESGF/cc-plugin-wcrp/refs/tags/v2.4.0b3/plugins/cmip7/config/wcrp/drs.toml))
+## Drs ([drs.toml](https://raw.githubusercontent.com/ESGF/cc-plugin-wcrp/refs/tags/v2.4.0/plugins/cmip7/config/wcrp/drs.toml))
 
 | Check | Property | Value |
 | --- | --- | ---|
@@ -124,7 +125,7 @@ See [this gist](https://gist.github.com/matthew-mizielinski/c88618e26f40126118ae
 | drs.time_range.label_precision | subhr | yyyyMMddhhmmss |
 | drs.time_range.label_precision | subhrPt | yyyyMMddhhmmss |
 
-## Geophysical variable ([geophysical_variable.toml](https://raw.githubusercontent.com/ESGF/cc-plugin-wcrp/refs/tags/v2.4.0b3/plugins/cmip7/config/wcrp/geophysical_variable.toml))
+## Geophysical variable ([geophysical_variable.toml](https://raw.githubusercontent.com/ESGF/cc-plugin-wcrp/refs/tags/v2.4.0/plugins/cmip7/config/wcrp/geophysical_variable.toml))
 
 | Check | Property | Value |
 | --- | --- | ---|
@@ -175,6 +176,16 @@ See [this gist](https://gist.github.com/matthew-mizielinski/c88618e26f40126118ae
 | variable.attributes.missing_value | value_type | float |
 | variable.attributes.missing_value | is_required | True |
 | variable.attributes.missing_value | constant | 1e+20 |
+| variable.attributes.flag_values | severity | H |
+| variable.attributes.flag_values | value_type | data |
+| variable.attributes.flag_values | is_required | True |
+| variable.attributes.flag_values | cv_source_term_key | flag_values |
+| variable.attributes.flag_values | expected_term_comparison | ordered_list |
+| variable.attributes.flag_meanings | severity | H |
+| variable.attributes.flag_meanings | value_type | str |
+| variable.attributes.flag_meanings | is_required | True |
+| variable.attributes.flag_meanings | cv_source_term_key | flag_meanings |
+| variable.attributes.flag_meanings | expected_term_comparison | ordered_list |
 | variable.attributes.scale_factor | severity | H |
 | variable.attributes.scale_factor | value_type | float |
 | variable.attributes.scale_factor | is_required | False |
@@ -190,8 +201,19 @@ See [this gist](https://gist.github.com/matthew-mizielinski/c88618e26f40126118ae
 | variable.attributes.coordinates | value_type | str |
 | variable.attributes.coordinates | is_required | False |
 | variable.attributes.coordinates | as_variable | True |
+| variable.flag_type | severity | H |
+| variable.flag_type | data_type | ['int16', 'int32', 'int64'] |
+| variable.flag_attributes.fill_value | severity | H |
+| variable.flag_attributes.fill_value | attribute_name | _FillValue |
+| variable.flag_attributes.fill_value | value_type | data |
+| variable.flag_attributes.fill_value | is_required | True |
+| variable.flag_attributes.fill_value | constant | -999 |
+| variable.flag_attributes.missing_value | severity | H |
+| variable.flag_attributes.missing_value | value_type | data |
+| variable.flag_attributes.missing_value | is_required | True |
+| variable.flag_attributes.missing_value | constant | -999 |
 
-## Coordinate variables ([coordinate_variables.toml](https://raw.githubusercontent.com/ESGF/cc-plugin-wcrp/refs/tags/v2.4.0b3/plugins/cmip7/config/wcrp/coordinate_variables.toml))
+## Coordinate variables ([coordinate_variables.toml](https://raw.githubusercontent.com/ESGF/cc-plugin-wcrp/refs/tags/v2.4.0/plugins/cmip7/config/wcrp/coordinate_variables.toml))
 
 | Check | Property | Value |
 | --- | --- | ---|
@@ -240,6 +262,9 @@ See [this gist](https://gist.github.com/matthew-mizielinski/c88618e26f40126118ae
 | coordinates.time.monotonicity | direction | increasing |
 | coordinates.time.attributes.calendar | severity | H |
 | coordinates.time.attributes.calendar | enum | ['standard', 'proleptic_gregorian', 'noleap', '365_day', 'all_leap', 'julian', '366_day', '360_day', 'utc', 'tai'] |
+| coordinates.time.squareness.climatology_types | time2 | monthly_climatology |
+| coordinates.time.squareness.climatology_types | time3 | daily_cycle |
+| coordinates.time.squareness.climatology_types | time4 | monthly_daily_statistics |
 | coordinates.time.squareness | severity | H |
 | coordinates.time.squareness | ref_calendar |  |
 | coordinates.time.squareness | ref_time_units |  |
@@ -249,9 +274,11 @@ See [this gist](https://gist.github.com/matthew-mizielinski/c88618e26f40126118ae
 | coordinates.time.calendar_recommendation | discouraged_values | ['standard'] |
 | coordinates.time.calendar_recommendation | preferred_value | proleptic_gregorian |
 
-## Project ([project.toml](https://raw.githubusercontent.com/ESGF/cc-plugin-wcrp/refs/tags/v2.4.0b3/plugins/cmip7/config/wcrp/project.toml))
+## Project ([project.toml](https://raw.githubusercontent.com/ESGF/cc-plugin-wcrp/refs/tags/v2.4.0/plugins/cmip7/config/wcrp/project.toml))
 
 | Check | Property | Value |
 | --- | --- | ---|
 |  | project_name | cmip7 |
 |  | project_version | 1.0 |
+| units.exponent_spelling | enabled | True |
+| units.exponent_spelling | severity | L |
