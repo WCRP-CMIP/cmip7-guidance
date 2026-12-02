@@ -321,6 +321,8 @@ The goal of this plugin is to provide a cohesive, extensible, and transparent sy
 A list of the checks included in the plugin for CMIP7 can be found [here](QC_checks.md).
 In addition to the CMIP7 plugin checks, modellers are strongly advised to run the CF-1.11 compliance checks (see example below).
 
+Modellers are strongly recommended to use the latest stable release of the QC checker, which is [v2.4.0](https://github.com/ESGF/cc-plugin-wcrp/releases/tag/v2.4.0).
+
 ### 🚧 Important Caveats
 
 - **Scope is limited**
