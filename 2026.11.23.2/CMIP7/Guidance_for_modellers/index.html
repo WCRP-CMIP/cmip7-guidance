@@ -6083,7 +6083,9 @@ Users should be aware that the primary source of CMIP7 CVs information is <a hre
 <p>The <strong>ESGF Quality Control (QC) solution</strong> is built around a new plugin developed for the <a href="http://ioos.github.io/compliance-checker/">IOOS Compliance Checker</a>, providing a unified and extensible way to validate climate model outputs intended for publication on the Earth System Grid Federation (ESGF). 
 Documentation for the WCRP plugin is <a href="https://esgf.github.io/cc-plugin-wcrp/">found here</a>.</p>
 <p>The goal of this plugin is to provide a cohesive, extensible, and transparent system that consolidates key checks for WCRP projects, covers at least the minimum requirements for ESGF publication, and produces standardized reporting.</p>
-<p>A list of the checks included in the plugin for CMIP7 can be found <a href="../QC_checks/">here</a>.</p>
+<p>A list of the checks included in the plugin for CMIP7 can be found <a href="../QC_checks/">here</a>.
+In addition to the CMIP7 plugin checks, modellers are strongly advised to run the CF-1.11 compliance checks (see example below).</p>
+<p>Modellers are strongly recommended to use the latest stable release of the QC checker, which is <a href="https://github.com/ESGF/cc-plugin-wcrp/releases/tag/v2.4.0">v2.4.0</a>.</p>
 <p>For known limitations of the wider QC workflow, their publication implications, and how to report unexpected findings, see <a href="../QC_known_issues/">QC known issues and reporting</a>.</p>
 <h3 id="important-caveats">🚧 Important Caveats<a class="headerlink" href="#important-caveats" title="Permanent link">&para;</a></h3>
 <ul>
@@ -6138,17 +6140,25 @@ Documentation for the WCRP plugin is <a href="https://esgf.github.io/cc-plugin-w
 <p>⚠️ Variable information in the CVs originates from the CMIP7 Data Request and is provided to the QC tool by <strong>esgvoc</strong>. It will follow data request releases until the new WCRP Variable Registry is established.</p>
 </blockquote>
 <p><strong>Usage</strong> is built on the IOOS Compliance Checker, maintaining workflow flexibility for modeling groups that already operate their own QA/QC pipelines. It generates atomic log files per run (at both file and dataset levels) and supports seamless parallel execution, enabling straightforward integration with batch schedulers and large-scale production workflows. 
-  <div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>compliance-checker<span class="w"> </span>-t<span class="w"> </span>wcrp_cmip6:1.0<span class="w"> </span>/path/to/data/file.nc
+Example usage:
+  <div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>compliance-checker<span class="w"> </span>-c<span class="w"> </span>strict<span class="w"> </span>-t<span class="w"> </span>wcrp_cmip7:1.0<span class="w"> </span>-t<span class="w"> </span>cf:1.11<span class="w"> </span>/path/to/data/file.nc
 </code></pre></div>
-The <strong>reporting system</strong> inherits the IOOS logic, combining output filtering, severity-based scoring, and granular reports suitable for both operational monitoring and expert review. Results can be easily mapped to standard logging levels (info, warning, critical), facilitating integration with existing QA dashboards.</p>
-<p>In addition, an <a href="https://github.com/ESGF/esgf-qa"><code>esgf-qa</code> module</a> provides a higher-level orchestration layer on top of the IOOS Compliance Checker. It applies the <code>cc-plugin-wcrp</code> consistently at the dataset level, automatically parallelizes checker execution across multiple files, and produces user-friendly aggregated reports. This greatly simplifies large-scale QC operations and makes results easier to browse, interpret, and integrate into your workflows. See <a href="https://esgf.github.io/esgf-qa/"><code>esgf-qa</code> documentation for the installation procedure</a>.</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>$<span class="w"> </span>esgqa<span class="w"> </span>-t<span class="w"> </span>wcrp_cmip6:latest<span class="w"> </span>-t<span class="w"> </span>cf:1.11<span class="w"> </span>-o<span class="w"> </span>/path/to/results/output<span class="w"> </span>/path/to/dataset
+In addition the required CMIP7 checks, running the CF checks is strongly recommended.
+CF-1.11 is the <a href=".././Global_Attributes/#table-2-required-global-attributes">minimum CF version required for CMIP7 data</a> (a checker for CF-1.12 and CF-1.13 is not yet available).
+Including the option <code>-c strict</code> reports checker findings across all severity levels (High, Medium, and Low), including informational checks issued at low severity. 
+While only high-severity findings block ESGF publication, addressing medium-severity findings is strongly recommended.</p>
+<p>The <strong>reporting system</strong> inherits the IOOS logic, combining output filtering, severity-based scoring, and granular reports suitable for both operational monitoring and expert review. Results can be easily mapped to standard logging levels (info, warning, critical), facilitating integration with existing QA dashboards.</p>
+<p>For checking a collection of files, such as the output from an entire simulation, use <a href="https://github.com/ESGF/esgf-qa"><code>esgf-qa</code></a> to run both the CMIP7-specific <code>wcrp_cmip7</code> checks and the CF checks across the collection. It coordinates file-based checking, supports parallel execution, and produces user-friendly aggregated reports. It also performs consistency checks across files and datasets that are not covered by checking each file individually. This greatly simplifies large-scale QC operations and makes results easier to browse, interpret, and integrate into your workflows.
+Example usage:
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>$<span class="w"> </span>esgqa<span class="w"> </span>-t<span class="w"> </span>wcrp_cmip7<span class="w"> </span>-t<span class="w"> </span>cf:1.11<span class="w"> </span>-o<span class="w"> </span>/path/to/results/output<span class="w"> </span>/path/to/simulation
 </code></pre></div>
+Use <code>compliance-checker</code> directly for targeted checks on individual files, and <code>esgf-qa</code> when preparing larger collections for publication. See the <a href="https://esgf.github.io/esgf-qa/"><code>esgf-qa</code> documentation</a> for installation and usage, and <a href="../QC_known_issues/">QC known issues and reporting</a> for known limitations and the publication implications of findings.</p>
 <h3 id="how-to-contribute-and-get-support">🗣️ How to Contribute and Get Support<a class="headerlink" href="#how-to-contribute-and-get-support" title="Permanent link">&para;</a></h3>
 <p>If you encounter issues or have suggestions, please <strong>open a GitHub issue</strong> on the project repository:<br />
 👉 <a href="https://github.com/ESGF/cc-plugin-wcrp/issues">https://github.com/ESGF/cc-plugin-wcrp/issues</a></p>
 <p>All questions related to these quality control checks should be asked via this route and the developers will 
-redirect issues related to other sources of information, e.g. CVs, as appropriate.</p>
+redirect issues related to other sources of information, e.g. CVs, as appropriate.
+Further guidance on reporting QC issues is <a href=".././QC_known_issues/">available here</a>.</p>
 <h2 id="8-archivingpublishing-output">8.  Archiving/publishing output<a class="headerlink" href="#8-archivingpublishing-output" title="Permanent link">&para;</a></h2>
 <p>The <a href="https://esgf.github.io/">Earth System Grid Federation (ESGF)</a> will facilitate the global distribution of CMIP7 output.</p>
 <div class="admonition tip">
