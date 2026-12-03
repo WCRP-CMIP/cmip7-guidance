@@ -323,6 +323,8 @@ In addition to the CMIP7 plugin checks, modellers are strongly advised to run th
 
 Modellers are strongly recommended to use the latest stable release of the QC checker, which is [v2.4.0](https://github.com/ESGF/cc-plugin-wcrp/releases/tag/v2.4.0).
 
+For known limitations of the wider QC workflow, their publication implications, and how to report unexpected findings, see [QC known issues and reporting](QC_known_issues.md).
+
 ### 🚧 Important Caveats
 
 - **Scope is limited**
