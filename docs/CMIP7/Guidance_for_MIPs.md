@@ -108,7 +108,7 @@ The Unharmonised Data Request will complement the Harmonised DR by allowing Comm
 ### Data request terminology and structure
 We are using the same structure for data requests as used in the Harmonised DR:
 
-1. **Opportunities:** A DR Opportunity lists variables needed from a set of experiments and explains why they're requested
+1. **Opportunities:** Each DR Opportunity lists variables needed from a set of experiments and explains why they're requested
 2. **Variable groups:** Each denotes a useful grouping of variables (e.g. daily atmospheric variables) with an assigned priority level (High, Medium, or Low)
 3. **Experiment groups:** Each denotes a convenient grouping CMIP7 experiments (e.g. ‘DECK’, ‘PMIP’)
 
