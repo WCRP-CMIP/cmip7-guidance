@@ -11,7 +11,7 @@ title: CMIP7 Participation Guidance for Modellers
 Groups who plan to participate in CMIP7 should (in roughly this order, although model documentation should be 
 provided as early as possible):
 
-* Inform the CMIP IPO of your intention to participate and confirming your key modelling centres contacts. Without completing this step, you will not receive key modelling centre communications.
+* Inform the CMIP IPO of your intention to participate, and confirm to the IPO your key modelling centre contacts. Without completing this step, you will not receive key modelling centre communications.
 
 * Indicate your intention to participate by [registering your institution and model](cv_registration.md) with the 
   [CMIP7 Controlled Vocabularies](https://github.com/WCRP-CMIP/CMIP7-CVs). 
