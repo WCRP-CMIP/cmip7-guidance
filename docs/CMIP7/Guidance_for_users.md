@@ -87,7 +87,6 @@ To enable modelling groups and others who support CMIP7 to demonstrate its impac
 ### Mandatory
 
 1. **Cite the specific dataset(s) used.**
-       <!-- TODO: Add a CMIP7 example of citation when one exists-->
 
      For each model whose data is used, please include:
 
@@ -97,7 +96,7 @@ To enable modelling groups and others who support CMIP7 to demonstrate its impac
         
     e.g. 
 
-    > Swart et al. (2019). CCCma CanESM5 model output prepared for CMIP6 CMIP historical. Earth System Grid Federation. https://doi.org/10.22033/ESGF/CMIP6.3610 .
+    > Roberts et al. (2026): ESGF-NG CMIP7.CMIP.UKNCSP.UKCM2a-0-HH.historical version 1. STFC. https://doi.org/10.82965/qkc2-9g82.
 
     - A table with at minimum the models ("sources"), institutions, and data citations as above. Adding the dataset version in the table is also strongly recommended. If the journal has a citation limit, putting the table in the Supporting Information is acceptable.
     - A data availability statement pointing to the table and acknowledging ESGF is required. 
@@ -109,7 +108,7 @@ To enable modelling groups and others who support CMIP7 to demonstrate its impac
     ??? Question "How to find the DOI and the version?"
         🔍 You can search databases.  The [Citation Search][citesearch] can help you find the DOI. [MetaGrid][metagrideast] results indicate the version and have a citation tab.
 
-        🤖 You can use the experimental python library [CMIPcite][cmipcite]. Input tracking_id(s), dataset PID(s) or file paths(s) to retrieve the citation (textually or in the bibtex format) and latex table of data information (⚠️status: feature in development).
+        🤖 You can use the python library [CMIPcite][cmipcite]. Input the `tracking_id`(s) global attribute of a file, dataset PID(s) or file paths(s) to retrieve the citation (textually or in the bibtex format) and latex table of data information.
   
         🖱️ You can also use the tracking id. Take the `tracking_id` global attribute of a file and search it in the [PID lookup page](https://esgf.wcrp-cmip.org/other-pid-lookup). The dataset version is at the end of the title in format vYYYYMMDD. For the citation link, click on "show raw JSON" and find the cite-as under the 'links' key (status: some cite-as are missing at the moment).
 
@@ -352,7 +351,7 @@ If something is missing from this documentation, please open an issue [here][iss
 
 
 
-###### Document version: 2026-11-03
+###### Document version: 2026-12-16
  <!--  all the github contributors to the page -->
 ###### Authors: Juliette Lavoie, James Anstey, Matthew Mizielinski, Paul Smith, Sasha Ames, Aparna Radhakrishnan, Eleanor O'Rourke 
  <!--  abbreviation -->
