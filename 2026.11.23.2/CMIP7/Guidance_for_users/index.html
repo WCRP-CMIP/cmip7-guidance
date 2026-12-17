@@ -5615,8 +5615,7 @@ Some datasets have a DOI, others not yet. You can see the latest [here](citesear
 <h3 id="mandatory">Mandatory<a class="headerlink" href="#mandatory" title="Permanent link">&para;</a></h3>
 <ol>
 <li>
-<p><strong>Cite the specific dataset(s) used.</strong>
-       <!-- TODO: Add a CMIP7 example of citation when one exists--></p>
+<p><strong>Cite the specific dataset(s) used.</strong></p>
 <p>For each model whose data is used, please include:</p>
 <ul>
 <li>A citation in the form of:</li>
@@ -5626,7 +5625,7 @@ Some datasets have a DOI, others not yet. You can see the latest [here](citesear
 </blockquote>
 <p>e.g. </p>
 <blockquote>
-<p>Swart et al. (2019). CCCma CanESM5 model output prepared for CMIP6 CMIP historical. Earth System Grid Federation. https://doi.org/10.22033/ESGF/CMIP6.3610 .</p>
+<p>Roberts et al. (2026): ESGF-NG <abbr title="Coupled Model Intercomparison Project phase 7">CMIP7</abbr>.CMIP.UKNCSP.UKCM2a-0-HH.historical version 1. STFC. https://doi.org/10.82965/qkc2-9g82.</p>
 </blockquote>
 <ul>
 <li>A table with at minimum the models ("sources"), institutions, and data citations as above. Adding the dataset version in the table is also strongly recommended. If the journal has a citation limit, putting the table in the Supporting Information is acceptable.</li>
@@ -5639,7 +5638,7 @@ Some datasets have a DOI, others not yet. You can see the latest [here](citesear
 <details class="question">
 <summary>How to find the DOI and the version?</summary>
 <p>🔍 You can search databases.  The <a href="https://cmip7-citations.ceda.ac.uk/citations/">Citation Search</a> can help you find the DOI. <a href="https://metagrid-ceda.east.esgf.io/search">MetaGrid</a> results indicate the version and have a citation tab.</p>
-<p>🤖 You can use the experimental python library <a href="https://cmipcite.readthedocs.io/en/latest/">CMIPcite</a>. Input tracking_id(s), dataset PID(s) or file paths(s) to retrieve the citation (textually or in the bibtex format) and latex table of data information (⚠️status: feature in development).</p>
+<p>🤖 You can use the python library <a href="https://cmipcite.readthedocs.io/en/latest/">CMIPcite</a>. Input the <code>tracking_id</code>(s) global attribute of a file, dataset PID(s) or file paths(s) to retrieve the citation (textually or in the bibtex format) and latex table of data information.</p>
 <p>🖱️ You can also use the tracking id. Take the <code>tracking_id</code> global attribute of a file and search it in the <a href="https://esgf.wcrp-cmip.org/other-pid-lookup">PID lookup page</a>. The dataset version is at the end of the title in format vYYYYMMDD. For the citation link, click on "show raw JSON" and find the cite-as under the 'links' key (status: some cite-as are missing at the moment).</p>
 <p>Note, in the citation service it is possible to have multiple versions of a citation (<em>different from the dataset version</em>) if a citation needs to be updated (to update the authors list, for example). In that case, vX will be added after the title in the textual citation.</p>
 </details>
@@ -5835,7 +5834,7 @@ for the authors of the reference paper(s) in the <a href="https://wcrp-cmip.gith
 <li>You have a more specific question ? Ask it on the <a href="https://github.com/orgs/Fresh-Eyes-on-CMIP/discussions">Fresh Eyes Platform</a> (You need to register <a href="https://github.com/Fresh-Eyes-on-CMIP/member-requests/issues/new?template=new_user.yml">here</a> first.) or on the <a href="https://wcrp-cmip.org/faqs/">community Q&amp;A Forum</a>.</li>
 </ul>
 <p>If something is missing from this documentation, please open an issue <a href="https://github.com/WCRP-CMIP/cmip7-guidance/issues">here</a>.</p>
-<h6 id="document-version-2026-11-03">Document version: 2026-11-03<a class="headerlink" href="#document-version-2026-11-03" title="Permanent link">&para;</a></h6>
+<h6 id="document-version-2026-12-16">Document version: 2026-12-16<a class="headerlink" href="#document-version-2026-12-16" title="Permanent link">&para;</a></h6>
 <!--  all the github contributors to the page -->
 <h6 id="authors-juliette-lavoie-james-anstey-matthew-mizielinski-paul-smith-sasha-ames-aparna-radhakrishnan-eleanor-orourke">Authors: Juliette Lavoie, James Anstey, Matthew Mizielinski, Paul Smith, Sasha Ames, Aparna Radhakrishnan, Eleanor O'Rourke<a class="headerlink" href="#authors-juliette-lavoie-james-anstey-matthew-mizielinski-paul-smith-sasha-ames-aparna-radhakrishnan-eleanor-orourke" title="Permanent link">&para;</a></h6>
 <!--  abbreviation -->
