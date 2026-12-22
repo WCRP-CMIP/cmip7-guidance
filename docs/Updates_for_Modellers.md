@@ -6,6 +6,38 @@ title: CMIP7 Updates for modelling groups
 # Updates for Modelling groups
 
 This page will be updated with information of interest to modelling groups that the CMIP IPO has communicated by email (most recent at top).
+---
+## 21 December 2026
+
+1.	Low (L) land use scenario forcing update
+2.	Updated scenario guidance
+3.	Temporary suspension of the ESGF Errata and ESGVOC web services over the holiday period
+4.	Earth system forcings Panel – open call for members and co-chairs
+5.	A big thank you from the IPO!
+
+### 1. Low (L) land use scenario forcing update
+The Low (L) land use scenario forcing is now available on the ESGF [here](https://metagrid.esgf-west.org/search?project=input4MIPs&versionType=all&activeFacets=%7B%22source_id%22%3A%22UofMD-landState-l-3-1%22%7D). The final L, ML and LN land use scenario extensions are expected to be delivered by the end of January 2027. All forcings data and documentation can be found at [input4MIPs](https://input4mips-cvs.readthedocs.io/en/latest/dataset-overviews/).
+
+### 2.	Updated scenario guidance
+We would like to provide further clarity on extensions, for both emissions and concentrations-driven simulations. For the AFT, all extensions should be run out to 2150 as Tier 1.  If running emissions-driven, esm-scen7-h-ext and esm-scen7-vl-ext are Tier 1 out to 2500.  If running concentrations-driven, scen7-h-ext and scen7-vl-ext are Tier 1 out to 2500.  All other extensions beyond 2150 are Tier 2 and not included in the AFT. Please see updated flowchart attached to email sent 22 December. The relevant [CMIP7 guidance pages](https://wcrp-cmip.github.io/cmip7-guidance/latest/CMIP7/Experiment_set_up_and_Forcings/#scenariomip) will be updated early in 2027.
+
+### 3.	Temporary suspension of the ESGF Errata and ESGVOC web services over the holiday period
+Due to heightened cybersecurity risks, the public access to the ESGF Errata and ESGVOC services have been suspended for the following period: **18 December 2026 – 4 January 2027**. More specifically, the scope of this temporary suspension is as follows:
+
+•	**ESGF Errata**: the entire web service is unavailable (errata.esgf.io), including both the consultation of existing errata and the submission of new ones.
+
+•	**ESGVOC**: both the web portal developed for browsing and exploring the controlled vocabularies (esgvoc.ipsl.fr) and its underlying web API are unavailable. However, the ESGVOC Python client available on GitHub and the CV repositories remain fully accessible and are not affected by these measures.
+
+### 4.	Earth system forcings Panel launched - open call for members and co-chairs
+The World Climate Research Programme (WCRP) Earth System Modelling and Observations ([ESMO](https://www.wcrp-esmo.org/)) project invites applications and nominations, including self-nominations, for two co-chairs and up to 13 members of a new Earth System Forcings Panel. The Panel will provide sustained scientific leadership, community coordination and strategic oversight for the development, evaluation and provision of forcing datasets required by Earth system modelling and related climate research and assessment activities. It will report to the ESMO Scientific Steering Group and will be supported by the CMIP International Project Office. We welcome applications from forcing data providers, Earth system modellers, integrated assessment modelling and scenario experts, observational scientists, infrastructure specialists and users of forcing datasets across the international climate research community. 
+
+[Find out more details and apply here](https://wcrp-cmip.org/open-call-for-earth-system-forcings-panel-26/)
+
+**Application deadline**: 11:00 UTC, Wednesday 27 January 2027
+
+### 5.	A big thank you from the IPO!
+We know we bombard you with emails, requests, surveys and updates so want to take this opportunity to say a massive thank you for all your dedication and hard work during 2026 to start delivering the CMIP7 Assessment Fast Track and wider CMIP7 data. It is great to see 19 models are now publishing data! 
+
 
 ---
 ## 2 December 2026
