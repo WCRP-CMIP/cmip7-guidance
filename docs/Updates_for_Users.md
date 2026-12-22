@@ -10,7 +10,26 @@ To sign up for the CMIP Community News mailing list please visit <https://wcrp-c
 !!! info "For perennial information, visit the [Guidance for users page](CMIP7/Guidance_for_users.md). "
 
 ---
+## 22 December 2026
+### Festive Period: CMIP Data Infrastructure Interruption
 
+In response to heightened cybersecurity risks and reduced staffing over the festive period, some CMIP data infrastructure providers may temporarily restrict access to services or reduce operational support.
+
+A confirmed service suspension is in place at CNRS-IPSL from 18 December 2026 to 4 January 2027. This affects:
+
+* ESGF Errata: The Errata service is unavailable for viewing or submitting errata.
+
+* ESGVOC: The web portal and API are unavailable. The ESGVOC Python client and controlled vocabulary repositories on GitHub remain accessible.
+
+* IPSL ESGF data node: The data node remains operational, ensuring continued access to French CMIP7 simulation data.
+
+Normal access to the affected services is expected to resume on the morning of 4 January 2027.
+
+Other ESGF infrastructure providers may also operate with reduced staffing, system availability or technical support during the holiday period, although no additional closures are yet confirmed.
+
+Users are encouraged to plan accordingly and anticipate potential delays or service interruptions. We will update [this article on the CMIP website](https://wcrp-cmip.org/infrastructure-system-closures-26q4/) if we become aware of any further service disruptions or planned closures.
+
+---
 ## 10 September 2026
 ### First CMIP7 results now available in the REF
 
